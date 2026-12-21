@@ -198,7 +198,7 @@ export const Footer = () => {
               © {currentYear} Clínica Lingual. Todos los derechos reservados.
               {" · "}Sitio creado por{" "}
               <a
-                href="https://canala-studio.com"
+                href="https://canalastudio.cl"
                 target="_blank"
                 rel="noopener"
                 className="transition-colors hover:text-white"
