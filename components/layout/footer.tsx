@@ -200,7 +200,7 @@ export const Footer = () => {
               <a
                 href="https://canalastudio.cl"
                 target="_blank"
-                rel="noopener"
+                rel="nofollow noopener"
                 className="transition-colors hover:text-white"
               >
                 Canala Studio
