@@ -68,7 +68,6 @@ const departments: Department[] = [
       { name: "Dra. Valentina Pinkas", role: "Cirujana Dentista", image: "/images/upload/Valentina Pinkas.webp", credentials: ["Registro N° 819970"], registroPdf: "/registros/valentina-pinkas.pdf" },
       { name: "Dr. Pablo Bórquez", role: "Cirujano Dentista", image: "/images/upload/Pablo Borquez.webp", credentials: ["Registro N° 477222"], registroPdf: "/registros/pablo-borquez.pdf" },
       { name: "Dra. María Paz Teutsch", role: "Cirujana Dentista", image: "/images/upload/María Paz Teutsch.webp", credentials: ["Registro N° 677533"], registroPdf: "/registros/maria-paz-teutsch.pdf" },
-      { name: "Dr. Vicente Martínez", role: "Cirujano Dentista", image: "/images/upload/Vicente Martinez.webp", credentials: ["Registro N° 612851"], registroPdf: "/registros/vicente-martinez.pdf" },
       { name: "Dr. Luis Francisco N.", role: "Cirujano Dentista", image: "/images/upload/Luis Francisco.webp", credentials: [] },
     ],
   },
