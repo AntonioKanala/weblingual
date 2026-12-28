@@ -86,12 +86,6 @@ const team = [
     image: "/images/upload/Bárbara Sepúlveda.webp",
     credential: "Registro N° 435023",
   },
-  {
-    name: "Dr. Vicente Martínez",
-    role: "Cirujano Dentista",
-    image: "/images/upload/Vicente Martinez.webp",
-    credential: "Registro N° 612851",
-  },
 ];
 
 const evaluationIncludes = [
@@ -340,7 +334,7 @@ export default function LandingOrtodonciaInvisiblePage() {
               la Superintendencia de Salud.
             </p>
           </FadeIn>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-6 sm:grid-cols-3">
             {team.map((member, i) => (
               <FadeIn key={member.name} delay={i * 0.1}>
                 <div className="overflow-hidden rounded-2xl bg-white shadow-sm">
@@ -350,7 +344,7 @@ export default function LandingOrtodonciaInvisiblePage() {
                       alt={`${member.name}, ${member.role} en Clínica Lingual`}
                       fill
                       className="object-cover object-top"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                      sizes="(max-width: 640px) 100vw, 33vw"
                     />
                   </div>
                   <div className="p-5">
